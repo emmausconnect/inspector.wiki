@@ -72,7 +72,7 @@
 </tr>
 <tr><td></td></tr>
 <tr>
-  <td><b>Vous pouvez maintenant lancer un inspection</b></td>
+  <td><b>Vous pouvez maintenant lancer une inspection</b></td>
 </tr>
 <tr>
   <td>
@@ -80,7 +80,6 @@
   </td>
 </tr>
 <tr><td></td></tr>
-</table>
 <tr>
   <td><b>Le rapport est généré dans le dossier sur la clé usb</td>
 </tr>
