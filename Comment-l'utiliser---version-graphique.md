@@ -45,7 +45,7 @@
 </tr>
 <tr><td></td></tr>
 <tr>
-  <td><b>Maintenant il ne reste plus qu'a l'utiliser</b></td>
+  <td><b>Maintenant il ne reste plus qu'à l'utiliser</b></td>
 </tr>
 <tr>
   <td>
