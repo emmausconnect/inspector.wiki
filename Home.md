@@ -1,1 +1,1 @@
-Welcome to the inspector wiki!
+Bienvenue sur le wiki de l'inspecteur.
