@@ -1,5 +1,8 @@
-Bienvenue sur le wiki de l'inspecteur. Vous trouverez sur ces pages de la documentation sur comment utiliser le logiciel. Pour reporter un bug ou un problème d'utilisation, rdv dans l'onglet "Issues".
-Liste non exhaustive des possibilités:
+Bienvenue sur le wiki de l'inspecteur. 
+<br />Vous trouverez sur ces pages de la documentation sur comment utiliser le logiciel. 
+<br />Pour reporter un bug ou un problème d'utilisation, rdv dans l'onglet ["Issues"](https://github.com/emmausConnect/inspector/issues).
+
+## Liste non exhaustive des possibilités:
 - mises à jour automatiques (pas besoin de re-télécharger le logiciel).
 - recherches des informations sur l'ordinateur via WMI
 - identification des ordinateurs inspectés de manière unique via un identifiant windows.
